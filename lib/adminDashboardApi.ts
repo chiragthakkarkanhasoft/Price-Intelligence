@@ -2,7 +2,7 @@ import type { ApiAdminDashboardResponse } from "@/types/adminDashboard";
 
 export const ADMIN_DASHBOARD_API_URL =
   process.env.ADMIN_DASHBOARD_API_URL ??
-  "https://multiperforate-lanora-overdetailed.ngrok-free.dev/admin-dashboard";
+  "https://price-monitoring-api.vercel.app/admin-dashboard";
 
 export const getAdminDashboard = async (): Promise<{
   data: ApiAdminDashboardResponse | null;
@@ -14,7 +14,6 @@ export const getAdminDashboard = async (): Promise<{
       cache: "no-store",
       headers: {
         Accept: "application/json",
-        "ngrok-skip-browser-warning": "true",
       },
     });
 

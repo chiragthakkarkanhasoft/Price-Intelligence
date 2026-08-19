@@ -2,7 +2,7 @@ import type { ApiProductResponse } from "@/types/productApi";
 
 export const PRODUCT_COMPARISON_API_URL =
   process.env.PRODUCT_COMPARISON_API_URL ??
-  "https://multiperforate-lanora-overdetailed.ngrok-free.dev/product";
+  "https://price-monitoring-api.vercel.app/product";
 
 export const getProductComparison = async (): Promise<{
   data: ApiProductResponse | null;
@@ -14,7 +14,6 @@ export const getProductComparison = async (): Promise<{
       cache: "no-store",
       headers: {
         Accept: "application/json",
-        "ngrok-skip-browser-warning": "true",
       },
     });
 
